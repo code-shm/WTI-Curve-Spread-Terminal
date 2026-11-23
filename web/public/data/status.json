@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-11-20T15:40:01.065638+00:00",
+  "run_at": "2026-11-23T18:34:11.235618+00:00",
   "sources": {
     "yfinance_continuous_wti": {
       "ok": true,
-      "rows": 2516
+      "rows": 2515
     },
     "eia_curve": {
       "ok": false,
