@@ -10,8 +10,8 @@
     "avg_loss": -9568.73
   },
   "out_of_sample": {
-    "sharpe": 0.207,
-    "total_pnl": 17552.02,
+    "sharpe": 0.226,
+    "total_pnl": 19192.02,
     "max_drawdown": -53966.0,
     "annual_turnover": 8.88,
     "n_trades": 13,
@@ -20,8 +20,8 @@
     "avg_loss": -4661.0
   },
   "full_sample": {
-    "sharpe": -0.018,
-    "total_pnl": -5984.99,
+    "sharpe": -0.013,
+    "total_pnl": -4344.99,
     "max_drawdown": -91872.0,
     "annual_turnover": 9.74,
     "n_trades": 47,
@@ -9855,8 +9855,8 @@
       "pnl": -5144.99
     },
     {
-      "date": "2026-11-26",
-      "pnl": -5984.99
+      "date": "2026-11-27",
+      "pnl": -4344.99
     }
   ],
   "params": {
