@@ -1,7 +1,7 @@
 {
   "in_sample": {
-    "sharpe": -0.113,
-    "total_pnl": -27377.01,
+    "sharpe": -0.103,
+    "total_pnl": -25057.01,
     "max_drawdown": -91872.0,
     "annual_turnover": 10.12,
     "n_trades": 34,
@@ -10,8 +10,8 @@
     "avg_loss": -9568.73
   },
   "out_of_sample": {
-    "sharpe": 0.288,
-    "total_pnl": 24492.02,
+    "sharpe": 0.255,
+    "total_pnl": 21682.01,
     "max_drawdown": -53966.0,
     "annual_turnover": 8.89,
     "n_trades": 13,
@@ -20,8 +20,8 @@
     "avg_loss": -4661.0
   },
   "full_sample": {
-    "sharpe": -0.009,
-    "total_pnl": -2884.99,
+    "sharpe": -0.01,
+    "total_pnl": -3374.99,
     "max_drawdown": -91872.0,
     "annual_turnover": 9.75,
     "n_trades": 47,
@@ -30,10 +30,6 @@
     "avg_loss": -7836.59
   },
   "equity_curve": [
-    {
-      "date": "2017-03-06",
-      "pnl": 0.0
-    },
     {
       "date": "2017-03-07",
       "pnl": 0.0
@@ -9852,7 +9848,11 @@
     },
     {
       "date": "2026-12-07",
-      "pnl": -2884.99
+      "pnl": -3054.99
+    },
+    {
+      "date": "2026-12-08",
+      "pnl": -3374.99
     }
   ],
   "params": {
