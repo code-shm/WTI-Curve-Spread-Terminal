@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-24T14:12:00.006391+00:00",
+  "run_at": "2026-12-25T14:08:59.413491+00:00",
   "sources": {
     "yfinance_continuous_wti": {
       "ok": true,
